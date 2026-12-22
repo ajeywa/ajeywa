@@ -7,7 +7,7 @@
 // YH2AX lower threshold goes from sweepStart to sweepEnd in steps of sweepStep.
 var sweepStart = 0;
 var sweepEnd = 100;
-var sweepStep = 10;
+var sweepStep = 5;
 // No area filter (every particle counted). Per-focus rows go in "Results", one row per threshold in "YH2AX_Sweep".
 
 macro "YH2AX Threshold Sweep" {
